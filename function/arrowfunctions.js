@@ -1,0 +1,1 @@
+const sayhi=function(name,age) {console.log(`hi my name is ${name}and i am ${age}years old`)}
